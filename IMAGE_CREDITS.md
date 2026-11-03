@@ -16,3 +16,6 @@
 | rainy-window-humidity-hero.jpg | 除濕機文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Rain_on_window_(Unsplash).jpg |
 | apartment-living-room-interior.jpg | 除濕機文章：租屋空間 | CC0 | https://commons.wikimedia.org/wiki/File:At_Home_(Unsplash).jpg |
 | clothespins-laundry-drying.jpg | 除濕機文章：災情與晾衣 | CC0 | https://commons.wikimedia.org/wiki/File:Out_to_Dry_(Unsplash).jpg |
+| phone-low-battery-power-bank-hero.jpg | 行動電源文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Dead_battery_(Unsplash).jpg |
+| travel-backpack-flatlay-power-bank.jpg | 行動電源文章：選購與攜帶 | CC0 | https://commons.wikimedia.org/wiki/File:Traveling_flatlay_(Unsplash).jpg |
+| airplane-window-power-bank-rules.jpg | 行動電源文章：登機規定 | CC0 | https://commons.wikimedia.org/wiki/File:Air_plane_window_(Unsplash).jpg |

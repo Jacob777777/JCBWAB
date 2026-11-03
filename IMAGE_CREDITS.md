@@ -22,3 +22,6 @@
 | sunny-palm-beach-sunscreen-hero.jpg | 防曬乳文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Palm_trees_on_a_white_beach_(Unsplash).jpg |
 | blue-sky-palm-trees-uv-protection.jpg | 防曬乳文章：紫外線 | CC0 | https://commons.wikimedia.org/wiki/File:Glare_of_the_sun_(Unsplash).jpg |
 | beach-sunset-water-resistant-sunscreen.jpg | 防曬乳文章：防水抗汗 | CC0 | https://commons.wikimedia.org/wiki/File:Dark_beach_in_summer_(Unsplash).jpg |
+| crispy-french-fries-air-fryer-hero.jpg | 氣炸鍋文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Truffle_Fries_(Unsplash).jpg |
+| small-kitchen-rental-space.jpg | 氣炸鍋文章：租屋空間 | CC0 | https://commons.wikimedia.org/wiki/File:Work_Around_The_House_(Unsplash).jpg |
+| fried-chicken-oil-splatter-cleaning.jpg | 氣炸鍋文章：災情與清潔 | CC0 | https://commons.wikimedia.org/wiki/File:Fried_Chicken_(Unsplash).jpg |

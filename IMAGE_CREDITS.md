@@ -25,3 +25,6 @@
 | crispy-french-fries-air-fryer-hero.jpg | 氣炸鍋文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Truffle_Fries_(Unsplash).jpg |
 | small-kitchen-rental-space.jpg | 氣炸鍋文章：租屋空間 | CC0 | https://commons.wikimedia.org/wiki/File:Work_Around_The_House_(Unsplash).jpg |
 | fried-chicken-oil-splatter-cleaning.jpg | 氣炸鍋文章：災情與清潔 | CC0 | https://commons.wikimedia.org/wiki/File:Fried_Chicken_(Unsplash).jpg |
+| backlit-mechanical-keyboard-hero.jpg | 機械鍵盤文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Keyboard_(Unsplash).jpg |
+| hands-typing-on-laptop-office.jpg | 機械鍵盤文章：打字環境 | CC0 | https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg |
+| backlit-keyboard-closeup-layout.jpg | 機械鍵盤文章：災情與細節 | CC0 | https://commons.wikimedia.org/wiki/File:Backlit_laptop_keyboard_(Unsplash).jpg |

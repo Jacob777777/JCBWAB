@@ -31,3 +31,6 @@
 | dental-clinic-chair-electric-toothbrush-hero.jpg | 電動牙刷文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Dentist_(Unsplash).jpg |
 | bathroom-sink-daily-brushing-routine.jpg | 電動牙刷文章：每日刷牙情境 | CC0 | https://commons.wikimedia.org/wiki/File:Dan_Watson_2014_(Unsplash).jpg |
 | dental-tools-tray-gum-care.jpg | 電動牙刷文章：災情與口腔照護 | CC0 | https://commons.wikimedia.org/wiki/File:Dentist_tools_and_window_(Unsplash).jpg |
+| apartment-hardwood-floor-robot-vacuum-hero.jpg | 掃地機器人文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Home_Sweet_Home_Pt._4_(Unsplash).jpg |
+| living-room-furniture-obstacles-floor.jpg | 掃地機器人文章：空間與障礙物 | CC0 | https://commons.wikimedia.org/wiki/File:Coffee_table_corner_in_a_London_apartment_(Unsplash).jpg |
+| cat-on-couch-pet-hair-cleaning.jpg | 掃地機器人文章：毛髮纏繞 | CC0 | https://commons.wikimedia.org/wiki/File:Cat_resting_on_a_couch_(Unsplash).jpg |

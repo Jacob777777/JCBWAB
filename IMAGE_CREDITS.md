@@ -28,3 +28,6 @@
 | backlit-mechanical-keyboard-hero.jpg | 機械鍵盤文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Keyboard_(Unsplash).jpg |
 | hands-typing-on-laptop-office.jpg | 機械鍵盤文章：打字環境 | CC0 | https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg |
 | backlit-keyboard-closeup-layout.jpg | 機械鍵盤文章：災情與細節 | CC0 | https://commons.wikimedia.org/wiki/File:Backlit_laptop_keyboard_(Unsplash).jpg |
+| dental-clinic-chair-electric-toothbrush-hero.jpg | 電動牙刷文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Dentist_(Unsplash).jpg |
+| bathroom-sink-daily-brushing-routine.jpg | 電動牙刷文章：每日刷牙情境 | CC0 | https://commons.wikimedia.org/wiki/File:Dan_Watson_2014_(Unsplash).jpg |
+| dental-tools-tray-gum-care.jpg | 電動牙刷文章：災情與口腔照護 | CC0 | https://commons.wikimedia.org/wiki/File:Dentist_tools_and_window_(Unsplash).jpg |

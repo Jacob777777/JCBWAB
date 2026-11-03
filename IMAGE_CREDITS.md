@@ -19,3 +19,6 @@
 | phone-low-battery-power-bank-hero.jpg | 行動電源文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Dead_battery_(Unsplash).jpg |
 | travel-backpack-flatlay-power-bank.jpg | 行動電源文章：選購與攜帶 | CC0 | https://commons.wikimedia.org/wiki/File:Traveling_flatlay_(Unsplash).jpg |
 | airplane-window-power-bank-rules.jpg | 行動電源文章：登機規定 | CC0 | https://commons.wikimedia.org/wiki/File:Air_plane_window_(Unsplash).jpg |
+| sunny-palm-beach-sunscreen-hero.jpg | 防曬乳文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Palm_trees_on_a_white_beach_(Unsplash).jpg |
+| blue-sky-palm-trees-uv-protection.jpg | 防曬乳文章：紫外線 | CC0 | https://commons.wikimedia.org/wiki/File:Glare_of_the_sun_(Unsplash).jpg |
+| beach-sunset-water-resistant-sunscreen.jpg | 防曬乳文章：防水抗汗 | CC0 | https://commons.wikimedia.org/wiki/File:Dark_beach_in_summer_(Unsplash).jpg |

@@ -1,6 +1,4 @@
---
-˙ㄎㄩㄛˉUser-agent: *
+User-agent: *
 Allow: /
 
 Sitemap: https://nian-gao.idv.tw/sitemap-index.xml
-

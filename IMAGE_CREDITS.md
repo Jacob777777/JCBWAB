@@ -34,3 +34,9 @@
 | apartment-hardwood-floor-robot-vacuum-hero.jpg | 掃地機器人文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Home_Sweet_Home_Pt._4_(Unsplash).jpg |
 | living-room-furniture-obstacles-floor.jpg | 掃地機器人文章：空間與障礙物 | CC0 | https://commons.wikimedia.org/wiki/File:Coffee_table_corner_in_a_London_apartment_(Unsplash).jpg |
 | cat-on-couch-pet-hair-cleaning.jpg | 掃地機器人文章：毛髮纏繞 | CC0 | https://commons.wikimedia.org/wiki/File:Cat_resting_on_a_couch_(Unsplash).jpg |
+| compact-space-heater-winter-desk-hero.webp | 租屋電暖器文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Winter_Workspace_2_(Unsplash).jpg |
+| small-rental-bedroom-heating-space.webp | 租屋電暖器文章：套房空間 | CC0 | https://commons.wikimedia.org/wiki/File:Hotel_bedroom_windows_(Unsplash).jpg |
+| winter-fireplace-heating-safety.webp | 租屋電暖器文章：取暖安全 | CC0 | https://commons.wikimedia.org/wiki/File:Winter_Warmer_(Unsplash).jpg |
+| holiday-gift-exchange-wrapping-hero.webp | 交換禮物文章首圖 | CC0 | https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg |
+| minimal-brown-paper-gift-box.webp | 交換禮物文章：簡約禮盒 | CC0 | https://commons.wikimedia.org/wiki/File:Brown_paper_gift_(Unsplash).jpg |
+| christmas-morning-gift-selection.webp | 交換禮物文章：避雷與包裝 | CC0 | https://commons.wikimedia.org/wiki/File:Christmas_Morning_(Unsplash).jpg |

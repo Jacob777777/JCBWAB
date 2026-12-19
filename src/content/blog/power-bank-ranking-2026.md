@@ -64,11 +64,11 @@ category: '3C 配件'
 
 ### 4. 第 4 名：CUKTECH 25000mAh 210W 旗艦款
 容量約 90Wh，具備多組 Type-C 雙向快充。快充協議支援廣，適合 3C 重度使用者，但機身偏重、價格也較高。
-<!-- TODO: 填入聯盟短網址（CUKTECH 25000mAh 210W） -->
+👉 [點此查看 MOMO 網購 CUKTECH 酷態科 20 號 P23 25000mAh 210W 最新優惠](https://pinkrose.info/3bOkV)
 
 ### 5. 第 5 名：Anker MagGo Qi2 15W 磁吸行動電源
 通過 Qi2 認證的磁吸款，15W 充電穩定度與發熱控制在同級中評價較佳，適合 iPhone 使用者。缺點是價格偏高，且對未貼磁吸環的 Android 手機不友善。
-<!-- TODO: 填入聯盟短網址（Anker MagGo Qi2 15W） -->
+👉 [點此查看 MOMO 網購 Anker MagGo A1664 Qi2 10000mAh 超薄磁吸行動電源最新優惠](https://greenmall.info/3bOkW)
 
 ### 6. 第 6 名：Anker 737 Power Bank（24,000mAh）
 雙向 140W、數位螢幕可顯示即時功率，在筆電族群中評價高。缺點是價格最高、機身最重。
